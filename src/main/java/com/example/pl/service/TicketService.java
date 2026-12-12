@@ -44,7 +44,7 @@ public class TicketService {
 
     private void validateTicket(Ticket ticket, String vehicleId){
         if(!vehicleId.equals(ticket.vehicleId()))
-            throw new ValidationException("Invalid vechile and ticket");
+            throw new ValidationException("Invalid vehicle and ticket");
     }
 
     private PriceStrategyType getStrategyType(VehicleType type){
